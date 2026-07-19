@@ -1,0 +1,37 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "totp-gate"
+version = "0.1.0"
+description = "Human-in-the-loop TOTP approval gate for dangerous AI-agent actions. Zero dependencies."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Baran Yakut" }]
+requires-python = ">=3.10"
+keywords = [
+  "totp",
+  "human-in-the-loop",
+  "ai-agents",
+  "agent-safety",
+  "approval",
+  "rfc-6238",
+  "2fa",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Security",
+]
+
+[project.urls]
+Homepage = "https://github.com/Himura22/totp-gate"
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/totp_gate"]
