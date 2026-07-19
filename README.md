@@ -1,5 +1,7 @@
 # totp-gate
 
+[![CI](https://github.com/Himura22/totp-gate/actions/workflows/ci.yml/badge.svg)](https://github.com/Himura22/totp-gate/actions/workflows/ci.yml)
+
 **Human-in-the-loop TOTP approval for dangerous AI-agent actions.**
 Zero dependencies — Python standard library only.
 
